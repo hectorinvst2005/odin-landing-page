@@ -1,0 +1,92 @@
+
+
+body{
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    font-family: Roboto,sans-serif;
+}
+
+.first-page{
+    background-color: #1F2937;
+    padding: 100px;
+    flex: 1;
+}
+
+.logo{
+    color: #F9FAF8;
+    font-size: 24px;
+}
+
+.subtext{
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+.header{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 100px;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    max-width: 350px;
+    flex-shrink: 0;
+    gap: 20px;
+}
+
+.rest1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+
+.image{
+    display: flex;
+    background-color: aqua;
+    min-width: 500px;
+    min-height: 200px;
+    flex-shrink: 0;
+    justify-content: center;
+    align-items: center;
+}
+
+.right-links{
+    display: flex;
+    gap: 20px; 
+}
+
+.title{
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+}
+
+a{
+    text-decoration: none;
+    color: #E5E7EB;
+}
+
+a:hover{
+    color: aqua;
+}
+
+p{
+    margin: 0;
+}
+
+button{
+    align-self: flex-start;
+    background-color: #3882F6;
+    color: #E5E7EB;
+    padding: 10px;
+    border-radius: 20%;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+/* Here ends the first page of the landing page */
