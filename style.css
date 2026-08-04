@@ -88,9 +88,10 @@ button{
     background-color: #3882F6;
     color: #E5E7EB;
     padding: 10px;
-    border-radius: 20%;
+    border-radius: 8px;
     padding-left: 20px;
     padding-right: 20px;
+    border: 0;
 }
 
 /* Here ends the first page of the landing page */
@@ -127,4 +128,62 @@ button{
 }
 .second-title{
     margin-bottom: 70px;
+}
+
+/* Here ends the second page */
+
+.third-page{
+    background-color: darkseagreen;
+    padding: 100px;
+}
+
+.third-container{
+    max-width: 50%;
+    margin: 0 auto;
+}
+.quote{
+    text-align: center;
+    max-width: fit-content;
+    font-size: 30px;
+}
+
+.signing{
+    text-align: right;
+}
+
+/* Third page ends here */
+
+.fourth-page{
+    padding: 100px;
+}
+
+.fourth-container{
+    display: flex;
+    background-color: #3882F6;
+    border-radius: 8px;
+    padding: 30px;
+    justify-content: space-around;
+}
+
+.button-call{
+    border: 2px white solid;
+    border-radius: 8px;
+}
+
+.info-call{
+    color: #F9FAF8;
+}
+
+/* Here ends the fourth page */
+
+.footer{
+    background-color: #1F2937;
+    padding: 30px;
+}
+
+.fifth-container{
+    color: #E5E7EB;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
